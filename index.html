@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drushti Mahajan | Web Developer</title>
+  <meta name="description" content="Portfolio of Drushti Mahajan, a web developer building fast, clean and responsive websites." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="code-rain" aria-hidden="true"></canvas>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">&lt;<span>Drushti</span>/&gt;</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li class="dropdown" id="projectsDropdown">
+          <button class="dropdown-btn" id="dropdownBtn" aria-haspopup="true" aria-expanded="false">
+            Projects <span class="caret">&#9662;</span>
+          </button>
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="#project-shop">E-Commerce Website</a></li>
+            <li><a href="#project-weather">Weather App</a></li>
+            <li><a href="#project-tasks">Task Manager</a></li>
+            <li><a href="#project-blog">Blog Platform</a></li>
+            <li class="divider"></li>
+            <li><a href="#projects">View all projects</a></li>
+          </ul>
+        </li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="prompt"><span class="green">drushti@portfolio</span>:<span class="blue">~</span>$ whoami</p>
+        <h1>Hi, I'm <span class="accent">Drushti Mahajan</span></h1>
+        <h2 class="typing-line">I'm a <span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="lead">I turn ideas into fast, accessible and beautiful websites &mdash; from pixel-perfect front-ends to reliable back-end logic.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Hire Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:drushti.mahajan@example.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="assets/profile.svg" alt="Portrait of Drushti Mahajan" width="320" height="320" />
+        </div>
+        <div class="code-badge b1">&lt;html/&gt;</div>
+        <div class="code-badge b2">{ css }</div>
+        <div class="code-badge b3">js()</div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <h2 class="section-title"><span class="hash">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <i class="dot r"></i><i class="dot y"></i><i class="dot g"></i>
+            <span>about.js</span>
+          </div>
+          <div class="terminal-body">
+            <blockquote class="quote">
+              &ldquo;A great website is more than code &mdash; it's a quiet conversation between design, logic and the person using it.&rdquo;
+            </blockquote>
+            <p>
+              I'm <strong>Drushti Mahajan</strong>, a web developer who loves building clean, responsive and user-friendly websites.
+              I enjoy turning complex problems into simple, elegant interfaces and I care about performance, accessibility and
+              maintainable code.
+            </p>
+            <p>
+              When I'm not coding, I'm exploring new frameworks, improving my UI skills and learning something new every day.
+            </p>
+          </div>
+        </div>
+
+        <ul class="stats">
+          <li><strong data-count="15">0</strong><span>Projects Built</span></li>
+          <li><strong data-count="2">0</strong><span>Certifications</span></li>
+          <li><strong data-count="10">0</strong><span>Technologies</span></li>
+          <li><strong data-count="100">0</strong><span>% Dedication</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <h2 class="section-title"><span class="hash">02.</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="skill" data-level="92"><div class="skill-head"><span>HTML5</span><span>92%</span></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="88"><div class="skill-head"><span>CSS3 / Responsive Design</span><span>88%</span></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="82"><div class="skill-head"><span>JavaScript (ES6+)</span><span>82%</span></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="75"><div class="skill-head"><span>React.js</span><span>75%</span></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="70"><div class="skill-head"><span>Node.js &amp; Express</span><span>70%</span></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="72"><div class="skill-head"><span>MySQL / MongoDB</span><span>72%</span></div><div class="bar"><i></i></div></div>
+      </div>
+      <div class="tags">
+        <span>Git &amp; GitHub</span><span>Bootstrap</span><span>Tailwind CSS</span><span>REST APIs</span><span>Figma</span><span>VS Code</span>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <h2 class="section-title"><span class="hash">03.</span> Projects</h2>
+      <div class="cards">
+        <article class="card" id="project-shop">
+          <div class="card-top"><span class="folder">&#128193;</span><span class="tech">HTML &middot; CSS &middot; JS</span></div>
+          <h3>E-Commerce Website</h3>
+          <p>A responsive online store with product filters, cart management and a smooth checkout flow.</p>
+          <div class="card-links"><a href="#" data-demo>Live Demo</a><a href="#" data-demo>Source Code</a></div>
+        </article>
+
+        <article class="card" id="project-weather">
+          <div class="card-top"><span class="folder">&#9925;</span><span class="tech">JavaScript &middot; API</span></div>
+          <h3>Weather App</h3>
+          <p>Search any city and get live temperature, humidity and a 5-day forecast with a clean UI.</p>
+          <div class="card-links"><a href="#" data-demo>Live Demo</a><a href="#" data-demo>Source Code</a></div>
+        </article>
+
+        <article class="card" id="project-tasks">
+          <div class="card-top"><span class="folder">&#9989;</span><span class="tech">React &middot; LocalStorage</span></div>
+          <h3>Task Manager</h3>
+          <p>Create, edit and track tasks with categories, due dates and a dark / light theme.</p>
+          <div class="card-links"><a href="#" data-demo>Live Demo</a><a href="#" data-demo>Source Code</a></div>
+        </article>
+
+        <article class="card" id="project-blog">
+          <div class="card-top"><span class="folder">&#9997;</span><span class="tech">Node &middot; Express &middot; MongoDB</span></div>
+          <h3>Blog Platform</h3>
+          <p>Full-stack blogging app with authentication, rich posts, comments and an admin dashboard.</p>
+          <div class="card-links"><a href="#" data-demo>Live Demo</a><a href="#" data-demo>Source Code</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATES ===== -->
+    <section class="section" id="certificates">
+      <h2 class="section-title"><span class="hash">04.</span> Certificates</h2>
+      <div class="cert-grid">
+        <figure class="cert">
+          <button class="cert-open" data-full="assets/certificate-1.svg" data-title="Responsive Web Design Certification" aria-label="View certificate 1 full size">
+            <img src="assets/certificate-1.svg" alt="Responsive Web Design certificate" loading="lazy" width="600" height="425" />
+          </button>
+          <figcaption>Responsive Web Design</figcaption>
+        </figure>
+        <figure class="cert">
+          <button class="cert-open" data-full="assets/certificate-2.svg" data-title="JavaScript Development Certification" aria-label="View certificate 2 full size">
+            <img src="assets/certificate-2.svg" alt="JavaScript Development certificate" loading="lazy" width="600" height="425" />
+          </button>
+          <figcaption>JavaScript Development</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <h2 class="section-title"><span class="hash">05.</span> Contact</h2>
+      <div class="contact-wrap">
+        <p class="contact-text">Have a project in mind or want to work together? Send me a message &mdash; I'd love to hear from you.</p>
+        <form id="contactForm" class="form" novalidate>
+          <label>Name<input type="text" id="cName" placeholder="Your name" required /></label>
+          <label>Email<input type="email" id="cEmail" placeholder="you@example.com" required /></label>
+          <label>Message<textarea id="cMsg" rows="5" placeholder="Tell me about your project..." required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&lt;/&gt; Designed &amp; built by <span class="accent">Drushti Mahajan</span> &copy; <span id="year">2026</span></p>
+  </footer>
+
+  <!-- Certificate lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxTitle"></p>
+  </div>
+
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">&uarr;</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b2a"/><stop offset="1" stop-color="#0a2a22"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00c97b"/><stop offset="1" stop-color="#00805a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g font-family="monospace" font-size="14" fill="#00ff9c" opacity=".18">
+    <text x="20" y="40">&lt;div class="dev"&gt;</text>
+    <text x="230" y="90">const code = true;</text>
+    <text x="30" y="350">return success;</text>
+    <text x="250" y="370">&lt;/div&gt;</text>
+  </g>
+  <!-- hair back -->
+  <path d="M105 190 C95 90 150 55 200 55 C250 55 305 90 295 190 C300 250 285 290 270 300 L130 300 C115 290 100 250 105 190Z" fill="#1b1411"/>
+  <!-- shoulders -->
+  <path d="M60 400 C65 335 120 305 200 305 C280 305 335 335 340 400Z" fill="url(#shirt)"/>
+  <!-- neck -->
+  <rect x="172" y="250" width="56" height="62" rx="18" fill="#e2a982"/>
+  <!-- face -->
+  <ellipse cx="200" cy="190" rx="78" ry="90" fill="#efbb94"/>
+  <!-- hair front -->
+  <path d="M120 175 C120 110 160 80 205 82 C250 84 282 115 280 175 C255 140 215 125 165 135 C145 140 130 155 120 175Z" fill="#1b1411"/>
+  <!-- eyes & glasses -->
+  <circle cx="168" cy="196" r="6" fill="#2a1a12"/>
+  <circle cx="232" cy="196" r="6" fill="#2a1a12"/>
+  <g fill="none" stroke="#00ff9c" stroke-width="4">
+    <rect x="138" y="176" width="62" height="42" rx="14"/>
+    <rect x="200" y="176" width="62" height="42" rx="14"/>
+    <path d="M200 194 h0"/>
+  </g>
+  <!-- smile -->
+  <path d="M175 238 Q200 258 225 238" fill="none" stroke="#a65a44" stroke-width="4" stroke-linecap="round"/>
+  <!-- collar code icon -->
+  <text x="200" y="372" text-anchor="middle" font-family="monospace" font-size="30" fill="#04130c" font-weight="700">&lt;/&gt;</text>
+</svg>
